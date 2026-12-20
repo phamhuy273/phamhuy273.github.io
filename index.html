@@ -445,6 +445,7 @@ small{letter-spacing:.04em;text-transform:uppercase;color:var(--accent);display:
 
 /* Gallery strip — crisp gallery prints */
 .project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 0 84px}
+.project-gallery--4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .shot-btn{display:flex;flex-direction:column;text-align:left;background:transparent;transition:opacity .2s}
 .shot-frame{position:relative;aspect-ratio:16 / 10;width:100%;overflow:hidden;background:var(--surface);border:1px solid var(--rule);transition:border-color .2s}
 .shot-frame img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
@@ -541,7 +542,7 @@ small{letter-spacing:.04em;text-transform:uppercase;color:var(--accent);display:
   .nav__links{gap:20px}
   .project-grid{grid-template-columns:40px 1fr;gap:12px 20px}
   .project-detail{grid-column:2}
-  .project-gallery{margin-left:60px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project-gallery,.project-gallery--4{margin-left:60px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .comp-item{grid-template-columns:68px 1fr auto;gap:8px 20px}
   .comp-note{grid-column:2 / -1}
 }
@@ -585,7 +586,7 @@ small{letter-spacing:.04em;text-transform:uppercase;color:var(--accent);display:
   .project-detail{grid-column:1 / -1}
   .spec-list{grid-template-columns:1fr;gap:4px}
   .spec-list dd{margin-bottom:8px}
-  .project-gallery{grid-template-columns:1fr}
+  .project-gallery,.project-gallery--4{grid-template-columns:1fr}
   .paper h3{font-size:28px}
   .venue{font-size:13px;gap:7px}
   .paper p,.bio p,.closing p{font-size:17px}
@@ -664,7 +665,7 @@ html:has(:focus-visible){scroll-behavior:auto}
        </dl>
       </div>
      </div>
-     <div class="project-gallery">
+     <div class="project-gallery project-gallery--4">
       <button type="button" class="shot-btn" data-shot="assets/projects/code-evidence-landing.webp" data-caption="Landing — interactive JD-to-code matching preview">
        <span class="shot-frame"><img src="assets/projects/code-evidence-landing.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Code Evidence landing page"></span>
        <span class="shot-cap"><span>Landing</span><span>01</span></span>
@@ -673,9 +674,13 @@ html:has(:focus-visible){scroll-behavior:auto}
        <span class="shot-frame"><img src="assets/projects/code-evidence-workspace.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Code Evidence recruiter matching workspace"></span>
        <span class="shot-cap"><span>Evidence Audit</span><span>02</span></span>
       </button>
-      <button type="button" class="shot-btn" data-shot="assets/projects/code-evidence-evi.webp" data-caption="Agentic Evi — grounded interview coach setup">
-       <span class="shot-frame"><img src="assets/projects/code-evidence-evi.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Code Evidence Evi interview coach"></span>
-       <span class="shot-cap"><span>Evi Coach</span><span>03</span></span>
+      <button type="button" class="shot-btn" data-shot="assets/projects/code-evidence-evi3d.webp" data-caption="Evi 3D Live Interview — Three.js voice interview grounded in candidate code">
+       <span class="shot-frame"><img src="assets/projects/code-evidence-evi3d.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Code Evidence 3D Evi live voice interview room asking a Redis question"></span>
+       <span class="shot-cap"><span>Evi 3D Interview</span><span>03</span></span>
+      </button>
+      <button type="button" class="shot-btn" data-shot="assets/projects/code-evidence-evi.webp" data-caption="Recruiter Prep — scoped Evi interview setup with commit-pinned code">
+       <span class="shot-frame"><img src="assets/projects/code-evidence-evi.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Code Evidence Evi interview preparation setup"></span>
+       <span class="shot-cap"><span>Interview Setup</span><span>04</span></span>
       </button>
      </div>
     </article>
@@ -702,9 +707,9 @@ html:has(:focus-visible){scroll-behavior:auto}
        <span class="shot-frame"><img src="assets/projects/tripplanner-landing.webp" width="1280" height="800" loading="lazy" decoding="async" alt="TripPlanner landing page"></span>
        <span class="shot-cap"><span>Landing</span><span>01</span></span>
       </button>
-      <button type="button" class="shot-btn" data-shot="assets/projects/tripplanner-map.webp" data-caption="Shared Map — MapLibre pins and day-by-day schedule">
-       <span class="shot-frame"><img src="assets/projects/tripplanner-map.webp" width="1280" height="800" loading="lazy" decoding="async" alt="TripPlanner shared map and daily itinerary"></span>
-       <span class="shot-cap"><span>Shared Map</span><span>02</span></span>
+      <button type="button" class="shot-btn" data-shot="assets/projects/tripplanner-map.webp" data-caption="Collaborative Planner — place search, day itinerary, and live MapLibre route map">
+       <span class="shot-frame"><img src="assets/projects/tripplanner-map.webp" width="1280" height="800" loading="lazy" decoding="async" alt="TripPlanner 3-column collaborative itinerary workspace with interactive MapLibre map"></span>
+       <span class="shot-cap"><span>Planner &amp; Map</span><span>02</span></span>
       </button>
       <button type="button" class="shot-btn" data-shot="assets/projects/tripplanner-explore.webp" data-caption="Explore — community itineraries ready to clone">
        <span class="shot-frame"><img src="assets/projects/tripplanner-explore.webp" width="1280" height="800" loading="lazy" decoding="async" alt="TripPlanner community explore view"></span>
